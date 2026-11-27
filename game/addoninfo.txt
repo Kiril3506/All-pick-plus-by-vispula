@@ -1,0 +1,24 @@
+"AddonInfo"
+{
+    "maps"                  "dota 5x5 1x1"
+    "PenaltiesEnabled"      "0"
+    "IsPlayable"            "1" 
+    "override_heroes"       "1"
+    "HeroGuidesSupported"   "1"
+    "ForceDefaultGuide"     "1"
+
+    "5x5"
+    {
+        "MaxPlayers"    "10"
+    }
+
+    "dota"
+    {
+        "MaxPlayers"    "10"
+    }
+
+    "1x1"
+    {
+        "MaxPlayers"    "2"
+    }
+}

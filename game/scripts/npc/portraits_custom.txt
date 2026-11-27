@@ -1,0 +1,133 @@
+"Portraits"
+{
+    "models/props_tree/mango_tree.vmdl"
+	{
+		"PortraitLightPosition"		"90.029999 -98.820000 228.479996"
+		"PortraitLightAngles"		"53.980000 128.309998 0.000000"
+		"PortraitLightFOV"		"63.000000"
+		"PortraitLightDistance"		"378.410004"
+		"PortraitLightColor"		"237 250 254"
+		"PortraitShadowColor"		"84 84 84"
+		"PortraitShadowScale"		"4.350000"
+		"PortraitAmbientColor"		"111 173 189"
+		"PortraitAmbientScale"		"6.280000"
+		"PortraitSpecularColor"		"251 74 84"
+		"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_windrunner.vmat"
+		// "PortraitBackgroundModel"		"models/props_tree/mango_tree.vmdl"
+		"PortraitLightScale"		"1.000000"
+		"PortraitGroundShadowScale"		"1.500000"
+		"PortraitAmbientDirection"		"-0.283 0.928 -0.243"
+		"PortraitAnimationActivity"		"ACT_DOTA_CAPTURE"
+		"cameras"
+		{
+			"Default"
+			{
+				"PortraitPosition"		"446.170013 -108.290001 45.690001"
+				"PortraitAngles"		"341.984253 168.549805 0.000000"
+				"PortraitFOV"		"20.000000"
+				"PortraitFar"		"1000.000000"
+			}
+			"summons"
+			{
+				"PortraitPosition"		"446.170013 -88.290001 -22.690001"
+				"PortraitAngles"		"341.984253 168.549805 0.000000"
+				"PortraitFOV"		"16.000000"
+				"PortraitFar"		"1000.000000"
+			}
+		}
+		"hero_presets"
+		{
+			"Default"
+			{
+				"PortraitHeroRotation"		"0.000000 0.000000 0.000000"
+			}
+		}
+		"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+		"PortraitSpecularPower"		"16.000000"
+		"PortraitBackgroundColor1"		"0.278431 0.717647 0.211765"
+		"PortraitBackgroundColor2"		"0.054902 0.133333 0.058824"
+		"PortraitBackgroundColor3"		"0.580392 0.949020 0.435294"
+		"PortraitBackgroundColor4"		"0.278431 0.717647 0.211765"
+		"EffectDissolveColor"		"1.000000 1.000000 1.000000"
+		"GodraysFXColor"		"1.000000 1.000000 1.000000"
+		"GroundfogFXColor"		"1.000000 1.000000 1.000000"
+		"PortraitAnimationCycle"		"0.000000"
+		"PortraitAnimationRate"		"1.000000"
+		"PortraitPlayIdleExpression"		"0"
+		"PortraitHideHero"		"0"
+		"PortraitHideParticles"		"0"
+		"PortraitHideDropShadow"		"0"
+		"PortraitDesaturateParticles"		"0"
+		"PortraitDesaturateHero"		"1"
+		"PortraitVignetteItem"		"0"
+		"PortraitAllowAnimatedPortrait"		"1"
+	}
+    "models/items/rattletrap/ti8_clockwerk_molewerk_power_cog/ti8_clockwerk_molewerk_power_cog.vmdl"
+	{
+		"PortraitLightPosition"		"202.70 -23.15 308.17"
+		"PortraitLightAngles"		"54.79 171.70 0.00"
+		"PortraitLightFOV"		"24"
+		"PortraitLightDistance"		"377"
+		"PortraitLightColor"		"254 248 242"
+		"PortraitShadowColor"		"74 74 74"
+		"PortraitShadowScale"		"5.000000"
+		"PortraitAmbientColor"		"79 108 108"
+		"PortraitAmbientScale"		"5.000000"
+		"PortraitSpecularColor"		"251 74 84"
+		"PortraitSpecularDirection"		"0.000000 0.000000 -1.000000"
+		"PortraitSpecularPower"		"16.000000"
+		"PortraitBackgroundColor1"		"0.767975 0.468651 0.140648"
+		"PortraitBackgroundColor2"		"0.250000 0.250000 0.250000"
+		"PortraitBackgroundColor3"		"0.500000 0.500000 0.500000"
+		"PortraitBackgroundColor4"		"0.700000 0.700000 0.700000"
+		"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_gradient_top.vmat"
+		"PortraitAnimationActivity"		"ACT_DOTA_IDLE"
+		"PortraitAnimationCycle"		"0.000000"
+		"PortraitAnimationRate"		"1.000000"
+		"PortraitHideHero"		"0"
+		"PortraitLightScale"		"4.500000"
+		"PortraitGroundShadowScale"		"1.500000"
+		"PortraitAmbientDirection"		"-79.070 -84.150 -25.320"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"352.20 33.16 282.10"
+				"PortraitAngles"		"35.93 185.00 0.00"
+				"PortraitFOV"		"16"
+			}
+		}
+	}
+    "models/wisdom.vmdl"
+	{
+		"PortraitLightPosition"		"12.80 31.69 403.79"
+		"PortraitLightAngles"		"36.26 192.11 0.00"
+		"PortraitLightFOV"		"75"
+		"PortraitLightDistance"		"233"
+		"PortraitLightColor"		"254 247 241"
+		"PortraitShadowColor"		"48 56 48"
+		"PortraitShadowScale"		"5.000000"
+		"PortraitAmbientColor"		"0 93 108"
+		"PortraitAmbientScale"		"5.000000"
+		"PortraitSpecularColor"		"251 242 111"
+		"PortraitBackgroundTexture"		"materials/vgui/hud/heroportraits/portraitbackground_gradient_top.vmat"
+        "PortraitParticle"		"particles/base_static/experience_shrine_ambient.vpcf"
+		"PortraitBackgroundColor1"		".24 .65 .67"
+		"PortraitBackgroundColor2"		".24 .65 .67"
+		"PortraitBackgroundColor3"		".24 .65 .67"
+		"PortraitBackgroundColor4"		".24 .65 .67"
+		"PortraitLightScale"		"2.200000"
+		"PortraitGroundShadowScale"		"1.500000"
+		"PortraitAmbientDirection"		"-47.070 -79.530 -16.620"
+		"PortraitAnimationActivity"		"ACT_DOTA_CAPTURE"
+		"cameras"
+		{
+			"default"
+			{
+				"PortraitPosition"		"591.93 -250.12 100"
+				"PortraitAngles"		"0 156.93 0.00"
+				"PortraitFOV"		"30"
+			}
+		}
+	}
+}

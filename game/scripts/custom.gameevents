@@ -1,0 +1,38 @@
+"CustomEvents"
+{
+    "event_toggle_alt_cast"
+    {
+        "ent_index"     "short"
+        "is_alted"      "bool"
+    }
+    "player_selected_hero_custom"
+    {
+        "hero_name"             "string"
+    }
+    "blessing_choose"
+    {
+        "PlayerID"      "short"
+        "blessing_id"   "string"
+    }
+    "blessing_upgrade"
+    {
+        "PlayerID"      "short"
+        "upgrade_id"    "string"
+    }
+    "blessing_reset_test"
+    {
+        "PlayerID"      "short"
+    }
+    "blessing_open_selection"
+    {
+        "tier"          "short"
+        "blessing_id"   "string"
+        "opt1"          "string"
+        "opt2"          "string"
+        "opt3"          "string"
+        "opt4"          "string"
+    }
+    "blessing_close_selection"
+    {
+    }
+}

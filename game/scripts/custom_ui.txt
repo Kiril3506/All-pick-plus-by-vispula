@@ -1,0 +1,35 @@
+{
+    "AspectSelection"
+    {
+        "AspectPanel"
+        {
+            "typeof" "Panel"
+            "hittest" "false"
+            
+            "AspectButton1"
+            {
+                "typeof" "Button"
+                "class" "AspectButton"
+                "onactivate" "AspectSelect('army_of_chaos')"
+                
+                "AspectImage"
+                {
+                    "typeof" "Image"
+                    "src" "s2r://panorama/images/spellicons/chaos_knight_phantasm.vtex_c"
+                }
+                
+                "AspectName"
+                {
+                    "typeof" "Label"
+                    "text" "#DOTA_Tooltip_ability_imba_chaos_knight_army_of_chaos"
+                }
+                
+                "AspectDescription" 
+                {
+                    "typeof" "Label"
+                    "text" "#DOTA_Tooltip_ability_imba_chaos_knight_army_of_chaos_Description"
+                }
+            }
+        }
+    }
+}

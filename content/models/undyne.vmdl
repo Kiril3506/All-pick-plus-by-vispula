@@ -1,0 +1,471 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:modeldoc41:version{12fc9d44-453a-4ae4-b4d9-7e2ac0bbd4e0} -->
+{
+	rootNode = 
+	{
+		_class = "RootNode"
+		children = 
+		[
+			{
+				_class = "RenderMeshList"
+				children = 
+				[
+					{
+						_class = "RenderMeshFile"
+						name = "Meshy_AI_Crimson_Tide_Huntress_0925134209_texture"
+						children = 
+						[
+							{
+								_class = "DynamicMeshDeformParams"
+								enable_dynamic_smooth_normals = false
+								smooth_normals_across_uv_seams = false
+								enable_dynamic_mesh_tension = false
+								tension_compress_scale = -2.0
+								tension_stretch_scale = 2.0
+							},
+							{
+								_class = "ModelModifier_Translate"
+								translation = [ 0.0, 0.0, 100.0 ]
+							},
+						]
+						filename = "models/meshy_ai_crimson_tide_huntress_0925134209_texture.fbm/Meshy_AI_Crimson_Tide_Huntress_0925134209_texture.fbx"
+						import_scale = 1.0
+						import_filter = 
+						{
+							exclude_by_default = false
+							exception_list = [  ]
+						}
+					},
+				]
+			},
+			{
+				_class = "MaterialGroupList"
+				children = 
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps = 
+						[
+							{
+								from = ""
+								to = "materials/undyne.vmat"
+							},
+						]
+						use_global_default = true
+						global_default_material = "materials/undyne.vmat"
+					},
+				]
+			},
+			{
+				_class = "HitboxSetList"
+				children = 
+				[
+					{
+						_class = "HitboxSet"
+						name = "default"
+						children = 
+						[
+							{
+								_class = "Hitbox"
+								parent_bone = "root"
+								surface_property = "player"
+								translation_only = false
+								group_id = 0
+								hitbox_mins = [ -26.718191, -48.645752, -120.08268 ]
+								hitbox_maxs = [ 15.912859, 28.501175, 67.2569 ]
+							},
+						]
+					},
+				]
+			},
+			{
+				_class = "BoneMarkupList"
+				bone_cull_type = "Aggressive"
+				primary_root_bone = "index_1_L"
+			},
+			{
+				_class = "Skeleton"
+				children = 
+				[
+					{
+						_class = "Bone"
+						name = "root"
+						children = 
+						[
+							{
+								_class = "Bone"
+								name = "thigh_L"
+								children = 
+								[
+									{
+										_class = "Bone"
+										name = "knee_L"
+										children = 
+										[
+											{
+												_class = "Bone"
+												name = "ankle_L"
+												children = 
+												[
+													{
+														_class = "Bone"
+														name = "toebase_L"
+														origin = [ 16.515089, -6.685793, -0.16366577 ]
+														angles = [ 0.0, 0.0, 0.0 ]
+														do_not_discard = false
+													},
+												]
+												origin = [ -5.060467, -5.2358084, -54.51985 ]
+												angles = [ 0.0, 0.0, 0.0 ]
+												do_not_discard = false
+											},
+										]
+										origin = [ -4.0518847, -3.9042344, -42.068768 ]
+										angles = [ 0.0, 0.0, 0.0 ]
+										do_not_discard = false
+									},
+								]
+								origin = [ -0.3108368, -12.707249, -19.81915 ]
+								angles = [ 0.0, 0.0, 0.0 ]
+								do_not_discard = false
+							},
+							{
+								_class = "Bone"
+								name = "thigh_R"
+								children = 
+								[
+									{
+										_class = "Bone"
+										name = "knee_R"
+										children = 
+										[
+											{
+												_class = "Bone"
+												name = "ankle_R"
+												children = 
+												[
+													{
+														_class = "Bone"
+														name = "ToeBase_R"
+														origin = [ 16.389359, 9.281718, -2.1474476 ]
+														angles = [ 0.0, 0.0, 0.0 ]
+														do_not_discard = false
+													},
+												]
+												origin = [ -4.5096607, 1.3933024, -48.595627 ]
+												angles = [ 0.0, 0.0, 0.0 ]
+												do_not_discard = false
+											},
+										]
+										origin = [ -6.381173, -0.06434202, -44.521576 ]
+										angles = [ 0.0, 0.0, 0.0 ]
+										do_not_discard = false
+									},
+								]
+								origin = [ -3.4995422, 10.359185, -20.20531 ]
+								angles = [ 0.0, 0.0, 0.0 ]
+								do_not_discard = false
+							},
+							{
+								_class = "Bone"
+								name = "spinel_1"
+								children = 
+								[
+									{
+										_class = "Bone"
+										name = "spinel2"
+										children = 
+										[
+											{
+												_class = "Bone"
+												name = "spinel3"
+												children = 
+												[
+													{
+														_class = "Bone"
+														name = "nesk1"
+														children = 
+														[
+															{
+																_class = "Bone"
+																name = "head"
+																children = 
+																[
+																	{
+																		_class = "Bone"
+																		name = "heir_ROCO"
+																		origin = [ -3.994299, 0.7985704, 11.166626 ]
+																		angles = [ 0.0, 0.0, 0.0 ]
+																		do_not_discard = false
+																	},
+																]
+																origin = [ 4.3268948, -0.062520504, 8.404512 ]
+																angles = [ 0.0, 0.0, 0.0 ]
+																do_not_discard = false
+															},
+														]
+														origin = [ -1.0416245, -0.2908187, 11.092406 ]
+														angles = [ 0.0, 0.0, 0.0 ]
+														do_not_discard = false
+													},
+													{
+														_class = "Bone"
+														name = "clavicle_L"
+														children = 
+														[
+															{
+																_class = "Bone"
+																name = "bicep_L"
+																children = 
+																[
+																	{
+																		_class = "Bone"
+																		name = "elbow_L"
+																		children = 
+																		[
+																			{
+																				_class = "Bone"
+																				name = "whist_L"
+																				children = 
+																				[
+																					{
+																						_class = "Bone"
+																						name = "trumb_0_L"
+																						children = 
+																						[
+																							{
+																								_class = "Bone"
+																								name = "trumb_1_L"
+																								origin = [ -0.39464498, 0.31890565, -2.8262324 ]
+																								angles = [ 0.0, 0.0, 0.0 ]
+																								do_not_discard = false
+																							},
+																						]
+																						origin = [ 4.378879, 1.1792336, -0.93641996 ]
+																						angles = [ 0.0, 0.0, 0.0 ]
+																						do_not_discard = false
+																					},
+																					{
+																						_class = "Bone"
+																						name = "index_0_L"
+																						origin = [ 1.0620689, -0.43438148, -7.081177 ]
+																						angles = [ 0.0, 0.0, 0.0 ]
+																						do_not_discard = false
+																					},
+																					{
+																						_class = "Bone"
+																						name = "mid_0_L"
+																						children = 
+																						[
+																							{
+																								_class = "Bone"
+																								name = "mid_1_L"
+																								origin = [ 0.72031736, 1.0255063, -0.05891323 ]
+																								angles = [ 0.0, 0.0, 0.0 ]
+																								do_not_discard = false
+																							},
+																						]
+																						origin = [ -0.62470436, 1.2355986, -6.419674 ]
+																						angles = [ 0.0, 0.0, 0.0 ]
+																						do_not_discard = false
+																					},
+																					{
+																						_class = "Bone"
+																						name = "forth_0_L"
+																						children = 
+																						[
+																							{
+																								_class = "Bone"
+																								name = "forth_1_L"
+																								origin = [ 1.2448525, 1.572753, 0.576632 ]
+																								angles = [ 0.0, 0.0, 0.0 ]
+																								do_not_discard = false
+																							},
+																						]
+																						origin = [ -1.9634752, 2.1008832, -5.0851574 ]
+																						angles = [ 0.0, 0.0, 0.0 ]
+																						do_not_discard = false
+																					},
+																					{
+																						_class = "Bone"
+																						name = "little_0_L"
+																						children = 
+																						[
+																							{
+																								_class = "Bone"
+																								name = "little_1_L"
+																								origin = [ 0.92851496, 1.3159387, 0.14345062 ]
+																								angles = [ 0.0, 0.0, 0.0 ]
+																								do_not_discard = false
+																							},
+																						]
+																						origin = [ -2.9959865, 2.2971258, -2.6505716 ]
+																						angles = [ 0.0, 0.0, 0.0 ]
+																						do_not_discard = false
+																					},
+																				]
+																				origin = [ -0.51279306, -0.1508522, -6.7793126 ]
+																				angles = [ 0.0, 0.0, 0.0 ]
+																				do_not_discard = false
+																			},
+																		]
+																		origin = [ 1.1717608, -5.7127447, -22.114643 ]
+																		angles = [ 0.0, 0.0, 0.0 ]
+																		do_not_discard = false
+																	},
+																]
+																origin = [ -3.0951147, -6.5697994, -27.2908 ]
+																angles = [ 0.0, 0.0, 0.0 ]
+																do_not_discard = false
+															},
+														]
+														origin = [ 1.9983187, -12.369925, -0.7916889 ]
+														angles = [ 0.0, 0.0, 0.0 ]
+														do_not_discard = false
+													},
+													{
+														_class = "Bone"
+														name = "clavicle_R"
+														children = 
+														[
+															{
+																_class = "Bone"
+																name = "bicep_R"
+																children = 
+																[
+																	{
+																		_class = "Bone"
+																		name = "elbow_R"
+																		children = 
+																		[
+																			{
+																				_class = "Bone"
+																				name = "whist_R"
+																				children = 
+																				[
+																					{
+																						_class = "Bone"
+																						name = "trumb_0_R"
+																						origin = [ 3.3828177, -1.5562401, -3.454216 ]
+																						angles = [ 0.0, 0.0, 0.0 ]
+																						do_not_discard = false
+																					},
+																					{
+																						_class = "Bone"
+																						name = "index_0_R"
+																						children = 
+																						[
+																							{
+																								_class = "Bone"
+																								name = "index_1_R"
+																								origin = [ 0.41867852, -0.2854042, -3.3768933 ]
+																								angles = [ 0.0, 0.0, 0.0 ]
+																								do_not_discard = false
+																							},
+																						]
+																						origin = [ 2.7662601, 1.2015762, -2.14998 ]
+																						angles = [ 0.0, 0.0, 0.0 ]
+																						do_not_discard = false
+																					},
+																					{
+																						_class = "Bone"
+																						name = "mid_0_R"
+																						children = 
+																						[
+																							{
+																								_class = "Bone"
+																								name = "mid_1_R"
+																								origin = [ 0.78258896, -1.6573107, -2.9164371 ]
+																								angles = [ 0.0, 0.0, 0.0 ]
+																								do_not_discard = false
+																							},
+																						]
+																						origin = [ -0.09079462, 2.1511655, -3.2374344 ]
+																						angles = [ 0.0, 0.0, 0.0 ]
+																						do_not_discard = false
+																					},
+																					{
+																						_class = "Bone"
+																						name = "forth_0_R"
+																						children = 
+																						[
+																							{
+																								_class = "Bone"
+																								name = "forth_1_R"
+																								origin = [ 1.0149198, -1.0251951, -2.6611028 ]
+																								angles = [ 0.0, 0.0, 0.0 ]
+																								do_not_discard = false
+																							},
+																						]
+																						origin = [ -1.7613697, 0.7669916, -3.677034 ]
+																						angles = [ 0.0, 0.0, 0.0 ]
+																						do_not_discard = false
+																					},
+																					{
+																						_class = "Bone"
+																						name = "little_0_R"
+																						children = 
+																						[
+																							{
+																								_class = "Bone"
+																								name = "little_1_R"
+																								origin = [ 1.3733187, -1.111659, -3.141465 ]
+																								angles = [ 0.0, 0.0, 0.0 ]
+																								do_not_discard = false
+																							},
+																						]
+																						origin = [ -3.5873637, -0.4712162, -3.3922977 ]
+																						angles = [ 0.0, 0.0, 0.0 ]
+																						do_not_discard = false
+																					},
+																				]
+																				origin = [ 1.9318285, 0.024713516, -6.2444634 ]
+																				angles = [ 0.0, 0.0, 0.0 ]
+																				do_not_discard = false
+																			},
+																		]
+																		origin = [ -0.6611557, 4.7384825, -21.943192 ]
+																		angles = [ 0.0, 0.0, 0.0 ]
+																		do_not_discard = false
+																	},
+																]
+																origin = [ -2.8699448, 0.2767961, -26.258865 ]
+																angles = [ 0.0, 0.0, 0.0 ]
+																do_not_discard = false
+															},
+														]
+														origin = [ -5.5834255, 13.046224, -2.7241445 ]
+														angles = [ 0.0, 0.0, 0.0 ]
+														do_not_discard = false
+													},
+												]
+												origin = [ -3.50299, -0.38698483, 11.575464 ]
+												angles = [ 0.0, 0.0, 0.0 ]
+												do_not_discard = false
+											},
+										]
+										origin = [ -4.16372, -1.9522982, 9.751517 ]
+										angles = [ 0.0, 0.0, 0.0 ]
+										do_not_discard = false
+									},
+								]
+								origin = [ -0.8612273, -0.9079218, 8.692541 ]
+								angles = [ 0.0, 0.0, 0.0 ]
+								do_not_discard = false
+							},
+						]
+						origin = [ 9.421944, 15.0967865, 122.65928 ]
+						angles = [ 0.0, 0.0, 0.0 ]
+						do_not_discard = false
+					},
+				]
+			},
+			{
+				_class = "AnimationList"
+				default_root_bone_name = "index_1_L"
+			},
+		]
+		model_archetype = ""
+		primary_associated_entity = "prop_dynamic"
+		document_sub_type = "ModelDocSubType_None"
+	}
+}

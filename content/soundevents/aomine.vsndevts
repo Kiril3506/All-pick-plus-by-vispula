@@ -1,0 +1,51 @@
+{
+	aomine_kill = 
+	{
+		type = "dota_src1_3d"
+		vsnd_files = 
+		[
+			"sounds/aomine_kill_1.vsnd",
+			"sounds/aomine_kill_2.vsnd",
+		]
+		volume = "20.00000"
+		pitch_rand_min = "0.000000"
+		pitch_rand_max = "0.000000"
+		pitch = "1.000000"
+		soundlevel = "100.000000"
+		distance_max = "1600.000000"
+		event_type = "1.000000"
+		vsnd_duration = 4.0000
+	}
+	aomine_defeat = 
+	{
+		type = "dota_src1_3d"
+		vsnd_files = 
+		[
+			"sounds/aomine_defeat.vsnd",
+		]
+		volume = "20.00000"
+		pitch_rand_min = "0.000000"
+		pitch_rand_max = "0.000000"
+		pitch = "1.000000"
+		soundlevel = "100.000000"
+		distance_max = "1600.000000"
+		event_type = "1.000000"
+		vsnd_duration = 4.0000
+	}
+	aomine_spawn = 
+	{
+		type = "dota_src1_3d"
+		vsnd_files = 
+		[
+			"sounds/aomine_spawn.vsnd",
+		]
+		volume = "20.00000"
+		pitch_rand_min = "0.000000"
+		pitch_rand_max = "0.000000"
+		pitch = "1.000000"
+		soundlevel = "100.000000"
+		distance_max = "1600.000000"
+		event_type = "1.000000"
+		vsnd_duration = 4.0000
+	}
+}
